@@ -14,6 +14,8 @@ Primeira configuração da spot
 
 - Intensidade ` Ve`
 
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
+
 Segunda configuração da spot
 
 - Cor ` Ve`
@@ -23,6 +25,8 @@ Segunda configuração da spot
 - Local ` Ve`
 
 - Intensidade ` Ve`
+
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
 
 ## 2° Point
 
@@ -36,6 +40,8 @@ Primeira configuração da point
 
 - Intensidade ` Ve`
 
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
+
 Segunda configuração da point
 
 - Cor ` Ve`
@@ -45,6 +51,8 @@ Segunda configuração da point
 - Local ` Ve`
 
 - Intensidade ` Ve`
+
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
 
 ## 3° Directional
 
@@ -60,6 +68,8 @@ Primeira configuração da Directional
 
 - Intensidade ` Ve`
 
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
+
 Segunda configuração da Directional
 
 - Cor ` Ve`
@@ -69,3 +79,5 @@ Segunda configuração da Directional
 - Local ` Ve`
 
 - Intensidade ` Ve`
+
+- Explicação das mudanças observadas: ` ffffaaaahhhh`
