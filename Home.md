@@ -10,7 +10,7 @@ Primeira configuração da spot
 
 - Distância/Range `13`
 
-- Localização `19.6x, 0.5Y, -121z`
+- Localização `19.6x, 0.548Y, -121z`
 
 - Intensidade `200`
 
@@ -19,7 +19,7 @@ Primeira configuração da spot
 <img width="1600" height="735" alt="WhatsApp Image 2026-08-19 at 08 37 13 (2)" src="https://github.com/user-attachments/assets/8560abc3-6229-48a0-8f25-753f9f89c415" />
 
 
-- Explicação das mudanças observadas: `A spot que ficou dentro do abajur, ficou branca e iluminando todo o ambiente ao seu redor, com pouca perca de iluminação na sua volta`
+- Explicação das mudanças observadas: `A spot ficou pegando apenas pegando uma parte da área selecionada e foi perdendo sua intensidade quanto mais longe se afastava do ponto principal`
 
 Segunda configuração da spot
 
@@ -37,17 +37,18 @@ Segunda configuração da spot
 
 Primeira configuração da point
 
-- Cor ` Ve`
+- Cor `Branco`
 
-- Distancia ` Ve`
+- Distância/Range `300`
 
-- Local ` Ve`
+- Localização `19.6x, 0.5416Y, -122z`
 
-- Intensidade ` Ve`
+- Intensidade `200`
+
 
 <img width="1600" height="738" alt="WhatsApp Image 2026-08-19 at 08 37 13 (1)" src="https://github.com/user-attachments/assets/7a30c860-3d26-4dc2-a6f4-f6add91b7069" />
 
-- Explicação das mudanças observadas: ` ffffaaaahhhh`
+- Explicação das mudanças observadas: `A  point que ficou dentro do abajur, ficou branca e iluminando todo o ambiente ao seu redor, com pouca perca de iluminação na sua volta`
 
 Segunda configuração da point
 
