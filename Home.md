@@ -21,7 +21,7 @@ Primeira configuração da spot
 
 - Explicação das mudanças observadas: `A spot ficou pegando apenas pegando uma parte da área selecionada e foi perdendo sua intensidade quanto mais longe se afastava do ponto principal`
 
-Segunda configuração da spot
+### Segunda configuração da spot
 
 - Cor ` Ve`
 
@@ -50,7 +50,7 @@ Primeira configuração da point
 
 - Explicação das mudanças observadas: `A  point que ficou dentro do abajur, ficou branca e iluminando todo o ambiente ao seu redor, com pouca perca de iluminação na sua volta`
 
-Segunda configuração da point
+### Segunda configuração da point
 
 - Cor ` Ve`
 
@@ -78,7 +78,7 @@ Primeira configuração da Directional
 
 - Explicação das mudanças observadas: ` ffffaaaahhhh`
 
-Segunda configuração da Directional
+### Segunda configuração da Directional
 
 - Cor ` Ve`
 
