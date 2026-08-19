@@ -16,6 +16,14 @@ Primeira configuração da spot
 
 Segunda configuração da spot
 
+- Cor ` Ve`
+
+- Distancia ` Ve`
+
+- Local ` Ve`
+
+- Intensidade ` Ve`
+
 ## 2° Point
 
 Primeira configuração da point
@@ -30,11 +38,18 @@ Primeira configuração da point
 
 Segunda configuração da point
 
+- Cor ` Ve`
+
+- Distancia ` Ve`
+
+- Local ` Ve`
+
+- Intensidade ` Ve`
 
 ## 3° Directional
 
 
-- Primeira configuração da Directional
+Primeira configuração da Directional
 
 
 - Cor ` Ve`
@@ -45,4 +60,12 @@ Segunda configuração da point
 
 - Intensidade ` Ve`
 
-- Segunda configuração da Directional
+Segunda configuração da Directional
+
+- Cor ` Ve`
+
+- Distancia ` Ve`
+
+- Local ` Ve`
+
+- Intensidade ` Ve`
