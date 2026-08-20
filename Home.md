@@ -16,22 +16,27 @@ Primeira configuração da spot
 
 - Ângulo `90.9`
 
-<img width="1600" height="735" alt="WhatsApp Image 2026-08-19 at 08 37 13 (2)" src="https://github.com/user-attachments/assets/8560abc3-6229-48a0-8f25-753f9f89c415" />
+<img width="1600" height="734" alt="WhatsApp Image 2026-08-20 at 18 51 17" src="https://github.com/user-attachments/assets/d8fc62c5-85e3-45f3-a991-64c022b4bc8b" />
+
 
 
 - Explicação das mudanças observadas: `A spot ficou pegando apenas pegando uma parte da área selecionada e foi perdendo sua intensidade quanto mais longe se afastava do ponto principal`
 
 ### Segunda configuração da spot
 
-- Cor ` Ve`
+- Cor `Azul escuro`
 
-- Distancia ` Ve`
+- Distância/Range `10`
 
-- Local ` Ve`
+- Localização `19x,1.5415y,-127.7z`
 
-- Intensidade ` Ve`
+- Intensidade `300000`
 
-- Explicação das mudanças observadas: ` ffffaaaahhhh`
+- Ângulo `60.9`
+
+<img width="579" height="408" alt="WhatsApp Image 2026-08-20 at 18 40 49" src="https://github.com/user-attachments/assets/f61adff6-0a91-4c83-a56b-2b4840c8533e" />
+
+- Explicação das mudanças observadas: ` Ela teve uma reação muito maior do que a primeira por causa da grande diferença de intensidade`
 
 ## 2° Point
 
@@ -72,7 +77,7 @@ Primeira configuração da Directional
 
 - Cor `Rosa`
 
-- Distância/Range `300`
+
 
 - Localização `4388x, 3729Y, 2400z`
 
@@ -84,12 +89,13 @@ Primeira configuração da Directional
 
 ### Segunda configuração da Directional
 
-- Cor ` Ve`
+- Cor `Laranja`
 
-- Distancia ` Ve`
+- Localização ` -1612x, 47y, 4827z`
 
-- Local ` Ve`
+- Intensidade `6`
 
-- Intensidade ` Ve`
+<img width="769" height="579" alt="WhatsApp Image 2026-08-20 at 18 44 17" src="https://github.com/user-attachments/assets/5ab74fed-017a-497a-a4cf-a6b749bf348b" />
 
-- Explicação das mudanças observadas: ` ffffaaaahhhh`
+
+- Explicação das mudanças observadas: ` Essa segunda directional mesmo estando mais longe ainda do que a primeira, ela teve uma reação mais forte por causa da sua intensidade`
