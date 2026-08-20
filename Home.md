@@ -1,10 +1,10 @@
 # Trabalho de iluminação
 
-Esse é um trabalho onde testamos 3 tipos diferentes de iluminação na Unity, onde cada uma das 3 luzes terá 2 mudanças.
+Esse é um trabalho em que testamos 3 tipos diferentes de iluminação na Unity, em que cada uma das 3 luzes terá 2 mudanças.
 
 ## 1° Spot
 
-Primeira configuração da spot
+Primeira configuração da Spot
 
 - Cor `Amarela`
 
@@ -18,11 +18,9 @@ Primeira configuração da spot
 
 <img width="1600" height="734" alt="WhatsApp Image 2026-08-20 at 18 51 17" src="https://github.com/user-attachments/assets/d8fc62c5-85e3-45f3-a991-64c022b4bc8b" />
 
+- Explicação das mudanças observadas: `A luz ficou mais concentrada em uma parte da área e foi perdendo intensidade conforme se afastava do ponto principal.`
 
-
-- Explicação das mudanças observadas: `A spot ficou pegando apenas pegando uma parte da área selecionada e foi perdendo sua intensidade quanto mais longe se afastava do ponto principal`
-
-### Segunda configuração da spot
+### Segunda configuração da Spot
 
 - Cor `Azul escuro`
 
@@ -36,11 +34,11 @@ Primeira configuração da spot
 
 <img width="579" height="408" alt="WhatsApp Image 2026-08-20 at 18 40 49" src="https://github.com/user-attachments/assets/f61adff6-0a91-4c83-a56b-2b4840c8533e" />
 
-- Explicação das mudanças observadas: ` Ela teve uma reação muito maior do que a primeira por causa da grande diferença de intensidade`
+- Explicação das mudanças observadas: ` A luz ficou muito mais forte que a primeira, principalmente por causa do aumento da intensidade. O ângulo menor também deixou a iluminação mais concentrada.`
 
 ## 2° Point
 
-Primeira configuração da point
+Primeira configuração da Point
 
 - Cor `Branco`
 
@@ -53,9 +51,9 @@ Primeira configuração da point
 
 <img width="1600" height="738" alt="WhatsApp Image 2026-08-19 at 08 37 13 (1)" src="https://github.com/user-attachments/assets/7a30c860-3d26-4dc2-a6f4-f6add91b7069" />
 
-- Explicação das mudanças observadas: `A  point que ficou dentro do abajur, ficou branca e iluminando todo o ambiente ao seu redor, com pouca perca de iluminação na sua volta`
+- Explicação das mudanças observadas: `A Point ficou dentro do abajur e iluminou o ambiente ao redor com uma luz branca. Por causa do Range alto, a iluminação alcançou uma área maior.`
 
-### Segunda configuração da point
+### Segunda configuração da Point
 
 - Cor `Laranja`
 
@@ -67,7 +65,7 @@ Primeira configuração da point
 
 <img width="504" height="570" alt="WhatsApp Image 2026-08-20 at 18 23 29" src="https://github.com/user-attachments/assets/a1ff9692-78ad-49fc-a0ec-fe513bb687e6" />
 
-- Explicação das mudanças observadas: `Essa segunda spot diferente da primeira teve uma reação muito mais forte envolta da sua área`
+- Explicação das mudanças observadas: `A luz ficou laranja e mais concentrada em uma área menor. O aumento da intensidade deixou a iluminação bem mais forte perto do ponto de origem.`
 
 ## 3° Directional
 
@@ -77,15 +75,13 @@ Primeira configuração da Directional
 
 - Cor `Rosa`
 
-
-
 - Localização `4388x, 3729Y, 2400z`
 
 - Intensidade `4`
 
 <img width="552" height="541" alt="WhatsApp Image 2026-08-20 at 18 33 59" src="https://github.com/user-attachments/assets/d91ec46e-5081-4139-a02e-8fe9eae6cd76" />
 
-- Explicação das mudanças observadas: ` A directional mesmo longe do cenário conseguiu criar uma boa iluminação rosa`
+- Explicação das mudanças observadas: ` Mesmo estando longe da cena, a Directional conseguiu iluminar o ambiente inteiro com uma luz rosa, pois esse tipo de luz funciona pela direção e não pela distância.`
 
 ### Segunda configuração da Directional
 
@@ -98,4 +94,4 @@ Primeira configuração da Directional
 <img width="769" height="579" alt="WhatsApp Image 2026-08-20 at 18 44 17" src="https://github.com/user-attachments/assets/5ab74fed-017a-497a-a4cf-a6b749bf348b" />
 
 
-- Explicação das mudanças observadas: ` Essa segunda directional mesmo estando mais longe ainda do que a primeira, ela teve uma reação mais forte por causa da sua intensidade`
+- Explicação das mudanças observadas: ` A luz ficou laranja e mais forte que na primeira configuração. O aumento da intensidade deixou o efeito da iluminação mais evidente na cena.`
