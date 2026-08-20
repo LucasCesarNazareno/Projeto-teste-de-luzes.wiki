@@ -52,15 +52,17 @@ Primeira configuração da point
 
 ### Segunda configuração da point
 
-- Cor ` Ve`
+- Cor `Laranja`
 
-- Distancia ` Ve`
+- Distância/Range `50`
 
-- Local ` Ve`
+- Localização `-1.6x, -25.06y, 12.233z`
 
-- Intensidade ` Ve`
+- Intensidade `3000`
 
-- Explicação das mudanças observadas: ` ffffaaaahhhh`
+<img width="504" height="570" alt="WhatsApp Image 2026-08-20 at 18 23 29" src="https://github.com/user-attachments/assets/a1ff9692-78ad-49fc-a0ec-fe513bb687e6" />
+
+- Explicação das mudanças observadas: `Essa segunda spot diferente da primeira teve uma reação muito mais forte envolta da sua área`
 
 ## 3° Directional
 
@@ -68,15 +70,17 @@ Primeira configuração da point
 Primeira configuração da Directional
 
 
-- Cor ` Ve`
+- Cor `Rosa`
 
-- Distancia ` Ve`
+- Distância/Range `300`
 
-- Local ` Ve`
+- Localização `4388x, 3729Y, 2400z`
 
-- Intensidade ` Ve`
+- Intensidade `4`
 
-- Explicação das mudanças observadas: ` ffffaaaahhhh`
+<img width="552" height="541" alt="WhatsApp Image 2026-08-20 at 18 33 59" src="https://github.com/user-attachments/assets/d91ec46e-5081-4139-a02e-8fe9eae6cd76" />
+
+- Explicação das mudanças observadas: ` A directional mesmo longe do cenário conseguiu criar uma boa iluminação rosa`
 
 ### Segunda configuração da Directional
 
