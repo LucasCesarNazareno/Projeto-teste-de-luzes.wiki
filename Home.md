@@ -95,3 +95,7 @@ Primeira configuração da Directional
 
 
 - Explicação das mudanças observadas: ` A luz ficou laranja e mais forte que na primeira configuração. O aumento da intensidade deixou o efeito da iluminação mais evidente na cena.`
+
+Criadores:
+- Guilherme dos Santos Pereira
+- Lucas Cesar Nazareno
